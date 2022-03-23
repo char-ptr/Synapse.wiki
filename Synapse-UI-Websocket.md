@@ -79,3 +79,4 @@ fn main () {
     execute("print'poggers'")
 }
 ```
+View src [here](https://github.com/pozm/Synapse/tree/main/examples/rust-synapse-ui-websocket)
